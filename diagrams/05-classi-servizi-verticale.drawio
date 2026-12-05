@@ -1,0 +1,138 @@
+<mxfile host="Electron">
+  <diagram name="05-classi-servizi-verticale" id="d1">
+    <mxGraphModel dx="2049" dy="1230" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="940" pageHeight="850" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;i&gt;Aspect&lt;/i&gt;&lt;br&gt;&lt;b&gt;AuditAspect&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;audit(joinPoint): scrive il registro di audit&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="350" x="280" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;i&gt;RestController&lt;/i&gt;&lt;br&gt;&lt;b&gt;AppointmentController&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;POST /appointments&lt;br&gt;POST /appointments/{id}/complete&lt;br&gt;POST /appointments/{id}/cancel&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="230" x="10" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;i&gt;Service&lt;/i&gt;&lt;br&gt;&lt;b&gt;AppointmentService&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;createAppointmentAs(actor, slotId, patientId)&lt;br&gt;createAppointment(patientId, slotId)&lt;br&gt;completeVisit(appointmentId, doctorId)&lt;br&gt;cancelAppointment(appointmentId, patientId)&lt;br&gt;findByPatient(patientId)&lt;br&gt;findByDoctor(doctorId)&lt;br&gt;requiredStatus(appointment, expected, action)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="169" width="350" x="280" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;i&gt;Component&lt;/i&gt;&lt;br&gt;&lt;b&gt;NoShowRiskCalculator&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;RISK_THRESHOLD = 0.5&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;calculateRisk(patientId): boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="250" x="680" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;i&gt;Service&lt;/i&gt;&lt;br&gt;&lt;b&gt;DoctorDelegationService&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;isAuthorized(requesterId, assignedId)&lt;br&gt;accept(delegationId, doctorId)&lt;br&gt;reject(delegationId, doctorId)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="250" x="680" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;i&gt;RestController&lt;/i&gt;&lt;br&gt;&lt;b&gt;InvoiceController&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;POST /appointments/{id}/invoice&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="230" x="10" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;i&gt;Service&lt;/i&gt;&lt;br&gt;&lt;b&gt;InvoiceService&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;issue(doctorUser, appointmentId)&lt;br&gt;find(actor, appointmentId)&lt;br&gt;pdf(user, appointmentId)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="350" x="280" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;i&gt;Component&lt;/i&gt;&lt;br&gt;&lt;b&gt;InvoicePdfGenerator&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;genera il PDF della fattura&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="250" x="680" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;i&gt;Service&lt;/i&gt;&lt;br&gt;&lt;b&gt;BillingService&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;issueInvoiceItem(appointment)&lt;br&gt;numberOf(item): String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="350" x="280" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;i&gt;RestController&lt;/i&gt;&lt;br&gt;&lt;b&gt;MedicalReportController&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;POST /medical-reports&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="230" x="10" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;i&gt;Service&lt;/i&gt;&lt;br&gt;&lt;b&gt;MedicalReportService&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;createReport(user, appointmentId, diagnosis, file)&lt;br&gt;getReport(user, reportId)&lt;br&gt;getReportByAppointment(user, appointmentId)&lt;br&gt;getAttachment(user, reportId)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="118" width="350" x="280" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="verticalAlign=top;html=1;overflow=fill;whiteSpace=wrap;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;div&gt;&lt;i&gt;Component&lt;/i&gt;&lt;/div&gt;&lt;b&gt;AttachmentStorage&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;div style=&quot;text-align:left;padding-left:4px&quot;&gt;salva e legge gli allegati&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="250" x="680" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="455" y="79" as="sourcePoint" />
+            <mxPoint x="455" y="125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n14" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="«@Audited»" vertex="1">
+          <mxGeometry height="17" width="80" x="415" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="180" as="sourcePoint" />
+            <mxPoint x="280" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n16" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="420" as="sourcePoint" />
+            <mxPoint x="280" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n17" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="685" as="sourcePoint" />
+            <mxPoint x="280" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n18" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="630" y="165" as="sourcePoint" />
+            <mxPoint x="680" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n19" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="255" />
+              <mxPoint x="660" y="320" />
+            </Array>
+            <mxPoint x="630" y="255" as="sourcePoint" />
+            <mxPoint x="680" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n20" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="630" y="390" as="sourcePoint" />
+            <mxPoint x="680" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n21" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="440" />
+              <mxPoint x="655" y="475" />
+            </Array>
+            <mxPoint x="630" y="440" as="sourcePoint" />
+            <mxPoint x="680" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n22" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="455" y="471" as="sourcePoint" />
+            <mxPoint x="455" y="525" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n23" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="655" />
+              <mxPoint x="650" y="395" />
+            </Array>
+            <mxPoint x="630" y="655" as="sourcePoint" />
+            <mxPoint x="680" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n24" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="630" y="690" as="sourcePoint" />
+            <mxPoint x="680" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n25" parent="1" style="shape=note;size=14;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Per leggibilità sono omessi i repository Spring Data JPA, usati dai servizi per l&#39;accesso ai dati. L&#39;AuditAspect intercetta i metodi annotati&lt;br&gt;con @Audited (annotazione custom) e registra l&#39;esito, anche quando l&#39;operazione fallisce." vertex="1">
+          <mxGeometry height="55" width="920" x="10" y="785" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

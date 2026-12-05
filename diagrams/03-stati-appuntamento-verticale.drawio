@@ -1,0 +1,116 @@
+<mxfile host="Electron">
+  <diagram name="03-stati-appuntamento-verticale" id="d1">
+    <mxGraphModel dx="1414" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="790" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="236" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;arcSize=30;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Prenotato&lt;/b&gt;&lt;br&gt;BOOKED" vertex="1">
+          <mxGeometry height="62" width="160" x="170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=1;arcSize=30;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Completato&lt;/b&gt;&lt;br&gt;COMPLETED" vertex="1">
+          <mxGeometry height="62" width="160" x="170" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=1;arcSize=30;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Fatturato&lt;/b&gt;&lt;br&gt;INVOICED" vertex="1">
+          <mxGeometry height="62" width="160" x="170" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=1;arcSize=30;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Refertato&lt;/b&gt;&lt;br&gt;REPORTED" vertex="1">
+          <mxGeometry height="62" width="160" x="170" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="236" y="731" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=1;arcSize=30;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Annullato&lt;/b&gt;&lt;br&gt;CANCELLED" vertex="1">
+          <mxGeometry height="62" width="160" x="560" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="626" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="43" as="sourcePoint" />
+            <mxPoint x="250" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n10" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="prenotazione" vertex="1">
+          <mxGeometry height="17" width="94.4" x="262" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="182" as="sourcePoint" />
+            <mxPoint x="250" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n12" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="visita svolta&lt;br&gt;[medico assegnato o delegato]" vertex="1">
+          <mxGeometry height="34" width="216.8" x="262" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="342" as="sourcePoint" />
+            <mxPoint x="250" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n14" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="pagamento registrato /&lt;br&gt;emette la fattura" vertex="1">
+          <mxGeometry height="34" width="166.4" x="262" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="502" as="sourcePoint" />
+            <mxPoint x="250" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n16" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="referto redatto&lt;br&gt;(allegato facoltativo)" vertex="1">
+          <mxGeometry height="34" width="166.4" x="262" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="250" y="662" as="sourcePoint" />
+            <mxPoint x="250" y="731" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n18" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="150" />
+            </Array>
+            <mxPoint x="330" y="150" as="sourcePoint" />
+            <mxPoint x="640" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n19" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="annullamento del paziente&lt;br&gt;oppure assenza senza sostituto&lt;br&gt;/ lo slot torna libero" vertex="1">
+          <mxGeometry height="51" width="224" x="373" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="640" y="342" as="sourcePoint" />
+            <mxPoint x="640" y="431" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n21" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="135" />
+              <mxPoint x="130" y="168" />
+            </Array>
+            <mxPoint x="170" y="135" as="sourcePoint" />
+            <mxPoint x="170" y="168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n22" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;labelBackgroundColor=#ffffff;" value="assenza con&lt;br&gt;sostituto /&lt;br&gt;riassegna" vertex="1">
+          <mxGeometry height="51" width="87.2" x="22.4" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" parent="1" style="shape=note;size=14;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Un&#39;operazione che viene eseguita da uno stato&lt;br&gt;diverso da quello previsto viene&lt;br&gt;rifiutata con&lt;br&gt;&lt;b&gt;&lt;i&gt;InvalidStateTransitionException&lt;/i&gt;&lt;/b&gt;&lt;br&gt;(risposta 409 Conflict)." vertex="1">
+          <mxGeometry height="110" width="320" x="430" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
